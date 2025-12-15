@@ -1,0 +1,22 @@
+body {
+    background-color: #F9F8F6; 
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.btn-light{
+    background-color: #D9CFC7;
+    border: none;
+}
+
+
+.navbar {
+    background-color: #EFE9E3; 
+
+}
+
+#result img, #favoritesList img {
+    max-width: 200px;
+    display: block;
+    margin-bottom: 10px;
+}
